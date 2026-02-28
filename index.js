@@ -3,7 +3,7 @@ const { exec } = require('child_process');
 const Consul = require('consul');
 
 const app = express();
-const port = process.argv[2] || 3000;
+const port = process.env.PORT || 3000;
 
 // Configuración de Consul
 const consul = new Consul({
